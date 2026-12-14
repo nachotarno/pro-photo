@@ -1,0 +1,57 @@
+PRO PHOTO · Motor fotográfico (etapa 2)
+=======================================
+
+Qué hace
+--------
+Analiza cada foto y decide sus propias correcciones: exposición, balance de
+blancos, recuperación de altas luces y sombras, blancos y negros, contraste
+global y local, quitar neblina, vibrance, saturación selectiva (cielos y
+verdes), reducción de ruido y nitidez. Todo pasa en tu computadora.
+
+Fidelidad 100 %
+---------------
+- No usa IA generativa: no inventa ni reconstruye nada.
+- Solo cambia luz y color de los píxeles que ya existen.
+- Detecta las caras únicamente para protegerlas: la luz se mide sobre ellas,
+  reciben menos claridad y nitidez, y el tono de piel queda fuera de los
+  cambios de saturación y de color de los estilos. Nunca se cambia la forma
+  de nada.
+- Enderezar y recortar están apagados salvo que los pidas.
+- Tus fotos originales nunca se tocan: los resultados se guardan aparte.
+
+Instalación (una sola vez)
+--------------------------
+1. Descomprimí esta carpeta donde quieras (por ejemplo, en Documentos).
+2. Doble clic en  instalar.bat
+   - Si no tenés Python, lo instala solo. Cuando termine, cerrá la ventana
+     y abrí instalar.bat otra vez.
+   - Si Windows muestra "Windows protegió su PC": "Más información" →
+     "Ejecutar de todas formas".
+3. Cuando diga "Todo listo", ya está.
+
+Uso
+---
+Opción A: arrastrá una o varias fotos (o una carpeta) sobre  MEJORAR.bat
+Opción B: poné fotos en la carpeta  fotos  y hacé doble clic en  MEJORAR.bat
+
+Te pregunta el estilo (Enter = Automático), la intensidad (Enter = 65) y si
+querés corregir movimiento leve (Enter = no).
+Los resultados quedan en la carpeta "PRO PHOTO resultados", junto a tus fotos:
+  - nombre_pro.jpg             la foto mejorada, en su resolución original
+  - nombre_antes_despues.jpg   comparación lado a lado
+  - informe.txt                qué se detectó y qué ajustes se aplicaron
+
+Corrección de movimiento leve (opcional): para fotos apenas movidas o
+blandas. Deshace el corrimiento sin inventar detalle; en las caras se aplica
+poco para no deformarlas. Si la persona se movió mucho, no hace milagros.
+
+Estilos: Automático, Natural, Vibrante, Cinematográfico, Retrato, Producto,
+Minimalista.
+
+Para usuarios avanzados (consola)
+---------------------------------
+.venv\Scripts\python motor\mejorar.py foto.jpg --estilo cine --intensidad 80 --formato PNG --enderezar --movimiento
+
+
+Formatos: JPG, PNG, WEBP y TIFF. Velocidad: unos segundos por foto de 12 MP
+en un Ryzen 5.
